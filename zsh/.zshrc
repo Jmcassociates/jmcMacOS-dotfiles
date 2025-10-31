@@ -10,4 +10,8 @@ eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 eval "$(atuin init zsh)"
 source <(carapace init zsh)
-
+# --- Load local, machine-specific settings and secrets ---
+# This will load your Google variables from a SECURE file
+if [ -f ~/.zshrc.local ]; then
+  source ~/.zshrc.local
+fi
