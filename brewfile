@@ -1,0 +1,19 @@
+# Taps (for special apps)
+tap "sst/tap"
+
+# Casks (GUI Apps & Fonts)
+cask "ghostty"
+cask "font-jetbrains-mono"
+cask "google-cloud-sdk"
+
+# Formulae (CLI Tools)
+brew "starship"
+brew "eza"
+brew "fzf"
+brew "zoxide"
+brew "atuin"
+brew "tmux"
+brew "git"
+brew "stow"
+brew "carapace"
+brew "opencode"
