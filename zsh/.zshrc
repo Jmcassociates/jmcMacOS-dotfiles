@@ -15,3 +15,7 @@ source <(carapace init zsh)
 if [ -f ~/.zshrc.local ]; then
   source ~/.zshrc.local
 fi
+
+# --- direnv ---
+# Load/unload environment variables on a per-directory basis
+eval "$(direnv hook zsh)"
