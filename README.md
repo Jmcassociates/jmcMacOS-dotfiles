@@ -91,7 +91,7 @@ Your setup is 99% complete. You just need to do two things:
    * Let go, and press **Shift \+ i** (a capital I).  
    * This will install all the Tmux plugins. Your status bar will reload with the full Catppuccin theme.
 
-Your "Ultimate Terminal" setup is now complete and identical to your other machine.
+Your "Ultimate Terminal" setup is now complete.
 
 ## **Customization**
 
@@ -122,4 +122,4 @@ Your main .zshrc file (from this repo) will automatically find and load these va
    font-size \= 16
 
 4. Save and exit.  
-5. **Restart the Ghostty app** (Cmd \+ Q) to see the change. (No stow command is needed if you edit the file in place, but running stow ghostty will ensure the link is correct if you ever move things).
+5. **Restart the Ghostty app** (Cmd \+ Q) to see the change. (You don't need to re-stow *if* you edited the file directly in your my-dotfiles folder, as the symlink is already pointing to it).
